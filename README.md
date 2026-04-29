@@ -77,7 +77,7 @@ Real-time    Socket.io · WebRTC · PeerJS
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chris%20Paul-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-url)
-[![Email](https://img.shields.io/badge/Email-reach%20out-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chris%20Paul-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/chrispau1/)
+[![Email](https://img.shields.io/badge/Email-reach%20out-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chrispaul68002@gmail.com)
 
 > *If you're building with LLMs or working on backend infrastructure — I'd love to connect.*
