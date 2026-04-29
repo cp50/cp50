@@ -17,7 +17,7 @@ I built something that fixes that.
 
 ## 🧠 What I'm working on
 
-### [ai-gateway](https://github.com/cp50/ai-gateway) — AI Inference Gateway
+### [ai-gateway](https://yummy-albertina-chrisp04-b2a2897d.koyeb.app/ask) — AI Inference Gateway
 A production-style AI inference gateway that routes LLM requests based on intent, model health, and cost.
 
 - 14-layer request pipeline: rate limiting → auth → quota → cache → intent detection → routing → failover → tracking  
@@ -33,7 +33,7 @@ A production-style AI inference gateway that routes LLM requests based on intent
 
 ---
 
-### [Prompt2Visuals](https://github.com/cp50/prompt2visuals) — Math Visualization Engine
+### [Prompt2Visuals](https://prompt2visuals.onrender.com/) — Math Visualization Engine
 Converts math prompts and equations into animations and plots for intuitive learning.
 
 - Supports functions like `y = sin(x)`, linear equations, 2D/3D expressions  
@@ -44,7 +44,7 @@ Converts math prompts and equations into animations and plots for intuitive lear
 
 ---
 
-### [Remote Collaboration Tool](https://github.com/cp50/remote-collaboration-tool) — Real-Time Platform
+### [Remote Collaboration Tool](https://remote-team.onrender.com/) — Real-Time Platform
 Full-stack collaboration platform with video, chat, AI summarization, and file management.
 
 - WebRTC video calls via PeerJS, real-time chat via Socket.io  
