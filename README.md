@@ -1,17 +1,7 @@
 # Hey, I'm Chris Paul 👋
 
-Backend Engineer focused on AI infrastructure, distributed systems, and real-world LLM applications.
-
-Most AI systems make the same mistake — every request goes to the same model, regardless of complexity or cost.  
+Most AI systems make the same mistake — every request goes to the same model.
 I built something that fixes that.
-
----
-
-## 🚀 What I bring
-
-- Build production-style backend systems using Node.js, Redis, and scalable APIs  
-- Design LLM infrastructure (routing, caching, failover, cost optimization)  
-- Strong focus on system design, performance, and real-world constraints  
 
 ---
 
@@ -58,12 +48,14 @@ Full-stack collaboration platform with video, chat, AI summarization, and file m
 ## 🛠️ Tech Stack
 
 
-Backend Node.js · Python · Express · FastAPI · REST APIs
-Databases MongoDB · Redis
-AI / LLMs Google Gemini · Groq · LLM Integration · Embeddings
-Infra Docker · Koyeb · Render · Upstash
-Auth JWT · OAuth
-Real-time Socket.io · WebRTC · PeerJS
+```
+Backend      Node.js · Python · Express · FastAPI · REST APIs
+Databases    MongoDB · Redis
+AI / LLMs    Google Gemini · Groq · LLM Integration · Embeddings
+Infra        Docker · Koyeb · Render · Upstash
+Auth         JWT · OAuth
+Real-time    Socket.io · WebRTC · PeerJS
+```
 
 
 ---
