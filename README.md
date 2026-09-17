@@ -1,11 +1,11 @@
-# Hey, I'm Chris Paul 👋
+# Hey, I'm Chris Paul 
 
 Most AI systems make the same mistake — every request goes to the same model.
 I built something that fixes that.
 
 ---
 
-## 🧠 What I'm working on
+## What I'm working on
 
 ### [ai-gateway](https://yummy-albertina-chrisp04-b2a2897d.koyeb.app/ask) — AI Inference Gateway
 A production-style AI inference gateway that routes LLM requests based on intent, model health, and cost.
